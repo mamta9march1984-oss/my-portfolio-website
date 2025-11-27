@@ -1,0 +1,218 @@
+ body {
+      background-color: rgb(0, 0, 33);
+      color: white;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    nav.navbar {
+      background-color: rgb(18, 18, 62);
+    }
+
+    .navbar-brand {
+      font-size: 1.5rem;
+      color: white !important;
+    }
+
+    .nav-link {
+      color: white !important;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover {
+      color: rgb(153, 153, 226) !important;
+      font-size: 1.01rem;
+    }
+
+    hr {
+      border: 0;
+      background: #9c97f1;
+      height: 1.2px;
+      margin: 40px 84px;
+    }
+
+    .first-section {
+      margin: 67px 0;
+    }
+
+    .left-section {
+      font-size: 2.1rem;
+    }
+
+    .purple {
+      color: rgb(170, 107, 228);
+    }
+
+    #element {
+      color: rgb(170, 107, 228);
+    }
+
+    .text-gray {
+      color: rgb(99, 99, 99);
+    }
+
+    /* Work experience timeline */
+    .second-section {
+      max-width: 80vw;
+      margin: auto;
+      height: auto;
+    }
+
+    .second-section h1 {
+      font-size: 1.9rem;
+    }
+
+    .timeline {
+      position: relative;
+      padding: 40px 0;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background-color: white;
+      transform: translateX(-50%);
+    }
+
+    .timeline-item {
+      position: relative;
+      margin: 50px 0;
+      width: 50%;
+      padding: 0 30px;
+    }
+
+    .timeline-item:nth-child(odd) {
+      left: 0;
+      text-align: right;
+    }
+
+    .timeline-item:nth-child(even) {
+      left: 50%;
+      text-align: left;
+    }
+
+    .timeline-item img {
+      width: 25px;
+      position: absolute;
+      top: 0;
+      transform: translateY(-50%);
+    }
+
+    .timeline-item:nth-child(odd) img {
+      right: -13px;
+    }
+
+    .timeline-item:nth-child(even) img {
+      left: -13px;
+    }
+
+    .vertical-title {
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .vertical-desc {
+      font-size: 0.8rem;
+      color: gray;
+    }
+
+    footer {
+      background-color: #0e0e1a;
+      color: white;
+      padding: 40px 0;
+    }
+
+    footer ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    footer ul li {
+      margin: 8px 0;
+    }
+
+    /* Fix blur on small screens */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Tablets + Mobile */
+@media (max-width: 992px) {
+
+  /* Timeline line always left side */
+  .timeline::before {
+    left: 20px;
+    transform: none;
+  }
+
+  /* All timeline items full width (1-column layout) */
+  .timeline-item {
+    width: 100% !important;
+    margin: 40px 0;
+    padding-left: 60px;
+    text-align: left !important;
+    left: 0 !important;
+    box-sizing: border-box;
+  }
+
+  /* Remove left/right alternate layout */
+  .timeline-item:nth-child(odd),
+  .timeline-item:nth-child(even) {
+    text-align: left !important;
+  }
+
+  /* Icon placement */
+  .timeline-item img {
+    left: 10px !important;
+    right: auto !important;
+    width: 30px;
+    top: 0;
+    transform: translateY(-50%);
+  }
+
+  /* Title text sizing */
+  .vertical-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: break-word;
+  }
+
+  /* Description readable + not overflowing */
+  .vertical-desc {
+    font-size: 1rem;
+    color: #cfcfcf;
+    line-height: 1.5;
+    word-break: break-word;
+    max-width: 100%;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 480px) {
+
+  .timeline::before {
+    left: 15px;
+  }
+
+  .timeline-item {
+    padding-left: 50px;
+  }
+
+  .timeline-item img {
+    left: 8px !important;
+    width: 24px;
+  }
+
+  .vertical-title {
+    font-size: 1.05rem;
+  }
+
+  .vertical-desc {
+    font-size: 0.9rem;
+  }
+}
